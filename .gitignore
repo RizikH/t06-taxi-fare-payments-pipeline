@@ -1,0 +1,10 @@
+.env
+*.env
+secrets*
+discovery/output/
+taxi_profile.txt
+*.csv
+*.parquet
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
